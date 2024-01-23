@@ -1,5 +1,5 @@
 # DSF Spring 2024 Learning Log Template
-![Mt. Rainier](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Rainier20200906.jpg/1080px-Rainier20200906.jpg)
+
 
 ## Prompts
 Following the [Rose/Bud/Thorn model](https://stormboard.com/blog/how-to-use-the-rose-bud-and-thorn-design-thinking-template):
