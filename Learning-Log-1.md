@@ -3,7 +3,7 @@
 ![Mt. Rainier](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Rainier20200906.jpg/640px-Rainier20200906.jpg)
 
 
-## Week 1 Topic: Principles of Open Science 
+## Week 1 Topic: Intro to Open Science 
 
 ### Rose:
 
