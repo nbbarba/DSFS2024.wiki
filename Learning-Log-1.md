@@ -17,17 +17,19 @@ Here is how the **rose/bud/thorn** learning model works:
 
 ### Rose:
 
-The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
+I was familiar with some aspects of "open science" such as data sharing and open-source software, but I was intrigued by how much more open science advocates were pushing for. I think that I've already bought in —I probably was an easy sell — but I can already see how difficult it would be for other researchers to buy in. I'm excited to see what progress is being made, and I'm hopeful to see many changes in the future as science becomes even more open and collaborative. 
 
 ### Bud:
-Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
+
+I'm interested to see how these elements are being embraced in different fields. My area of interest is clinical research, and so much of the work I currently do is on a dataset that is not public and the research being done is limited to relatively few people. I see a host of reasons why it might not be a good idea to release the data publicly (PHI, data updates, etc.), but I'm willing to entertain the advantages of making it open someday. It's ultimately not my call, but it is an interesting thought experiment that I think should be repeated with every meaningful dataset. 
 
 ### Thorn:
-Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
+
+In our break-out discussion, two of the participants brought up issues of trust in the scientific community. Essentially, it felt like they were arguing that you wouldn't be able to sell certain groups of people on open science concepts because of a lack of trust in scientists from previous incidents. It made me realize that the open science community needs to make a compelling argument about how their guiding principles will prevent future problems and build trust. 
 
 ### Additional thought
-Write anything that you think would be important for YOU later on.
 
+I am hopeful to some day be writing and publishing papers on the research where I have contributed. I need to remember the points that were made so that I can decide if I want to press for open peer review, open access, etc. 
 ****
 
-Last Edit Jan-03-2024
+Last Edit Jan-29-2024
