@@ -1,19 +1,7 @@
 # DSF Spring 2024 Learning Log Entry #1
 
-![Mt. Rainier](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Rainier20200906.jpg/1080px-Rainier20200906.jpg)
+![Mt. Rainier](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Rainier20200906.jpg/640px-Rainier20200906.jpg)
 
-## Prompts
-Following the [Rose/Bud/Thorn model](https://stormboard.com/blog/how-to-use-the-rose-bud-and-thorn-design-thinking-template):
-
-The **rose/bud/thorn learning model** is a simple but powerful tool for reflection and improvement. It encourages people to identify positive aspects (roses), challenges (thorns), and opportunities (buds) in a given situation. This information can then be used to plan for the future and make changes as needed.
-
-Here is how the **rose/bud/thorn** learning model works:
-
-* **Identify roses**. What went well? What did you enjoy? What were you proud of?
-* **Identify thorns**. What challenges did you face? What could have been done better? What did you learn from your mistakes?
-* **Identify buds**. What opportunities are there for growth? What are you curious about? What new things would you like to try?
-
-****
 
 ### Rose:
 
@@ -29,7 +17,7 @@ In our break-out discussion, two of the participants brought up issues of trust 
 
 ### Additional thought
 
-I am hopeful to some day be writing and publishing papers on the research where I have contributed. I need to remember the points that were made so that I can decide if I want to press for open peer review, open access, etc. 
+I am hopeful to someday be writing and publishing papers on the research where I have contributed. I need to remember the points that were made so that I can decide if I want to press for open peer review, open access, etc. 
 ****
 
 Last Edit Jan-29-2024
