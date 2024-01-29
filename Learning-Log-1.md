@@ -3,6 +3,8 @@
 ![Mt. Rainier](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Rainier20200906.jpg/640px-Rainier20200906.jpg)
 
 
+## Week 1 Topic: Principles of Open Science 
+
 ### Rose:
 
 I was familiar with some aspects of "open science" such as data sharing and open-source software, but I was intrigued by how much more open science advocates were pushing for. I think that I've already bought in —I probably was an easy sell — but I can already see how difficult it would be for other researchers to buy in. I'm excited to see what progress is being made, and I'm hopeful to see many changes in the future as science becomes even more open and collaborative. 
