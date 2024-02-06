@@ -1,31 +1,19 @@
-# DSF Spring 2024 Learning Log 2
+# DSF Spring 2024 Learning Log Entry #2
 
 
 ## Prompts
-Following the [Rose/Bud/Thorn model](https://stormboard.com/blog/how-to-use-the-rose-bud-and-thorn-design-thinking-template):
-
-The **rose/bud/thorn learning model** is a simple but powerful tool for reflection and improvement. It encourages people to identify positive aspects (roses), challenges (thorns), and opportunities (buds) in a given situation. This information can then be used to plan for the future and make changes as needed.
-
-Here is how the **rose/bud/thorn** learning model works:
-
-* **Identify roses**. What went well? What did you enjoy? What were you proud of?
-* **Identify thorns**. What challenges did you face? What could have been done better? What did you learn from your mistakes?
-* **Identify buds**. What opportunities are there for growth? What are you curious about? What new things would you like to try?
-
-****
 
 ### Rose:
-
-The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
+Something that stood out to me was the idea of treating data as a long-term resource. The more thought you put into a good data management plan —especially when it comes to reuse— the easier your future life will be. I am looking forward to learning more about how I can make the most of the databases I currently work with. 
 
 ### Bud:
-Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
+I am interested in looking at data management plans in my respective field (clinical research). I know it can be a bit complicated with protected health information, so I want to see examples of how that is handled. I want to learn the best practices so I will be confident when I have to create my data management plans. 
 
 ### Thorn:
-Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
+Something that is still a bit unclear to me is how pervasive open datasets are in clinical research. I know there are large datasets that are open to researchers (such as NHANES, All of Us, etc.), but how often do local hospitals, doctors, etc., put their datasets online? I would guess that a lot of hospitals/clinics are not very open with their data, for a variety of legitimate reasons, so it may just be that the data sharing occurs within a care network. This is something that I need to investigate more. 
 
 ### Additional thought
-Write anything that you think would be important for YOU later on.
+I think that some of the resources such as the DART project and the Belmont Form Scorecards will be worth referencing in future projects.  
 
 ****
 
