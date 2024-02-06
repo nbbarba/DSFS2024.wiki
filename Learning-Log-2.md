@@ -1,5 +1,9 @@
 # DSF Spring 2024 Learning Log Entry #2
 
+![Data](https://upload.wikimedia.org/wikipedia/commons/3/32/Data_ST.jpg?20110116182637)
+
+
+## Week 2 Topic: Data Management
 
 ### Rose:
 Something that stood out to me was the idea of treating data as a long-term resource. The more thought you put into a good data management plan —especially when it comes to reuse— the easier your future life will be. I am looking forward to learning more about how I can make the most of the databases I currently work with. 
