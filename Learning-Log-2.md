@@ -1,8 +1,6 @@
 # DSF Spring 2024 Learning Log Entry #2
 
 
-## Prompts
-
 ### Rose:
 Something that stood out to me was the idea of treating data as a long-term resource. The more thought you put into a good data management plan —especially when it comes to reuse— the easier your future life will be. I am looking forward to learning more about how I can make the most of the databases I currently work with. 
 
