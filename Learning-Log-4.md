@@ -1,32 +1,19 @@
-# DSF Spring 2024 Learning Log Template
-
-
-## Prompts
-Following the [Rose/Bud/Thorn model](https://stormboard.com/blog/how-to-use-the-rose-bud-and-thorn-design-thinking-template):
-
-The **rose/bud/thorn learning model** is a simple but powerful tool for reflection and improvement. It encourages people to identify positive aspects (roses), challenges (thorns), and opportunities (buds) in a given situation. This information can then be used to plan for the future and make changes as needed.
-
-Here is how the **rose/bud/thorn** learning model works:
-
-* **Identify roses**. What went well? What did you enjoy? What were you proud of?
-* **Identify thorns**. What challenges did you face? What could have been done better? What did you learn from your mistakes?
-* **Identify buds**. What opportunities are there for growth? What are you curious about? What new things would you like to try?
+# DSF Spring 2024 Learning Log 4
 
 ****
 
 ### Rose:
+This presentation helped me see some of the tools and ideas that exist for documentation. I knew it was important, and I have tried to create my own systems, but I have not really seen many real-world examples. It was cool to see how easy it is to create new websites, wiki's, and pages on GitHub. I really want to play around with Quarto and Juptyer Books. I think those would be very useful in my work. 
 
-The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
 
 ### Bud:
-Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
+The discussion on documentation in FOSS was useful, but I need to see more clearly how to do it inside my research ecosystem. I use STATA primarily, and I think that there is probably a system within STATA that could be useful for sharing code and documenting my updates. I think if I continued to explore how Markdown files are documented, it would help with my work. 
 
 ### Thorn:
-Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
+I still have some work to do in getting my website formatted and working. I was struggling a bit with the URL and branches, but I think I'm close to getting it working. I hope to find more examples and resources to help in this process. 
 
 ### Additional thought
-Write anything that you think would be important for YOU later on.
-
+I think that I need to find more ways to update my Github and site consistently so that I have documented examples of my work. I have a presentation next week and I need to start creating a CV. I think these would both fit well on GitHub. 
 ****
 
-Last Edit Jan-03-2024
+Last Edit Feb-20-2024
