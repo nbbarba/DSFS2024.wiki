@@ -1,32 +1,16 @@
 # DSF Spring 2024 Learning Log Template
 
-
-## Prompts
-Following the [Rose/Bud/Thorn model](https://stormboard.com/blog/how-to-use-the-rose-bud-and-thorn-design-thinking-template):
-
-The **rose/bud/thorn learning model** is a simple but powerful tool for reflection and improvement. It encourages people to identify positive aspects (roses), challenges (thorns), and opportunities (buds) in a given situation. This information can then be used to plan for the future and make changes as needed.
-
-Here is how the **rose/bud/thorn** learning model works:
-
-* **Identify roses**. What went well? What did you enjoy? What were you proud of?
-* **Identify thorns**. What challenges did you face? What could have been done better? What did you learn from your mistakes?
-* **Identify buds**. What opportunities are there for growth? What are you curious about? What new things would you like to try?
-
 ****
 
 ### Rose:
-
-The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
+The discussion of what it takes to be a leader left an impression on me. I have had a few experiences with leadership, and the things that Rudy said struck a chord, especially his points about creating a "culture of success". I remember that when I felt like I was doing a good job as a leader I was being a good "facilitator", and his words reinforced that idea to me. In FOSS, the discussion on "research objects" helped me articulate the work that I do. Often it is working on a presentation or a poster, but right now it usually is some type of data project that needs to exist and be accessible to other researchers. 
 
 ### Bud:
-Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
+I am intrigued by the ins and outs of project management. I know we only touched on some of it briefly, but I felt like there was more for me to learn there. I like to plan and be organized, but I've never had experience doing that with large, collaborative projects, and I feel like some of the software and guidelines would be helpful. 
 
 ### Thorn:
-Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
-
-### Additional thought
-Write anything that you think would be important for YOU later on.
+I'm still struggling with the best way to give more structure to the research objects that I'm working on. I know that GitHub has been what we've primarily worked with, but I'm wondering if there is a more appropriate way because my work deals with private health information. I'm thinking there could be a middle ground, or maybe I could use the structure of GitHub into something that is more familiar to the clinicians I work with. 
 
 ****
 
-Last Edit Jan-03-2024
+Last Edit Feb-20-2024
