@@ -1,4 +1,4 @@
-# DSF Spring 2024 Learning Log 4
+# DSF Spring 2024 Learning Log Entry 4
 
 ****
 
