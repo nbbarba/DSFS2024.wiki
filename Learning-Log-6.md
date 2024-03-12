@@ -1,32 +1,17 @@
-# DSF Spring 2024 Learning Log Template
-
-
-## Prompts
-Following the [Rose/Bud/Thorn model](https://stormboard.com/blog/how-to-use-the-rose-bud-and-thorn-design-thinking-template):
-
-The **rose/bud/thorn learning model** is a simple but powerful tool for reflection and improvement. It encourages people to identify positive aspects (roses), challenges (thorns), and opportunities (buds) in a given situation. This information can then be used to plan for the future and make changes as needed.
-
-Here is how the **rose/bud/thorn** learning model works:
-
-* **Identify roses**. What went well? What did you enjoy? What were you proud of?
-* **Identify thorns**. What challenges did you face? What could have been done better? What did you learn from your mistakes?
-* **Identify buds**. What opportunities are there for growth? What are you curious about? What new things would you like to try?
+# DSF Spring 2024 Learning Log Entry 6
 
 ****
 
 ### Rose:
 
-The highlight from the previous FOSS session, such as something you found particularly interesting. This could also be something you're excited to implement now.
+I am very intrigued by the idea of working with containers. In the past, I have done all my analysis on my own laptop with software installed locally, but it does seem like I am starting projects that will require more collaboration and flexibility. I feel like containers might be an answer to some of the problems I will face including: working on company computers, storing data in the cloud, and sharing info with collaborators. 
 
 ### Bud:
-Something that you are looking forward to digging into deeper. This could also include ideas on how to apply concepts to your research in the future.
+I haven't watched the second session yet, but I feel like there is still a lot for me to learn about how to create and deploy containers. I think I specifically need to look at ones that utilize Python or R, or others that focus on data science. 
 
 ### Thorn:
-Something that was challenging that could be worked on, such as anything that wasn't 100% clear and could be elaborated on. Any sticking points should be addressed here.
-
-### Additional thought
-Write anything that you think would be important for YOU later on.
+I am curious how easy it is to use containers with collaborators who are less tech-savvy. Is there a software program that allows them to easily run and manage them on the receiving end? I think containers would be useful to me, but I think right now I see them as something that would make my work reproducible and I could use personally. 
 
 ****
 
-Last Edit Jan-03-2024
+Last Edit Mar-12-2024
